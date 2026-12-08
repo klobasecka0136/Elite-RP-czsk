@@ -495,3 +495,106 @@ section h2 {
         border-radius: 14px;
     }
 }
+
+/* =====================================
+   ELITE RP – ADMIN & DEVELOPER TEAM
+===================================== */
+
+.team-section {
+    position: relative;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.team-card {
+    padding: 30px;
+    background: linear-gradient(
+        145deg,
+        rgba(15, 43, 31, 0.96),
+        rgba(8, 18, 14, 0.98)
+    );
+    border: 1px solid rgba(229, 189, 104, 0.35);
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+    transition: 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    border-color: #e5bd68;
+    box-shadow: 0 12px 35px rgba(229, 189, 104, 0.1);
+}
+
+.team-card-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 20px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(229, 189, 104, 0.3);
+}
+
+.team-card-header h3 {
+    color: #e5bd68;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.team-icon {
+    color: #e5bd68;
+    font-size: 30px;
+}
+
+.team-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.team-member {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.team-member:last-child {
+    border-bottom: none;
+}
+
+.team-member span {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+}
+
+.team-member strong {
+    color: #ffffff;
+    font-size: 14px;
+    text-align: right;
+}
+
+.team-member .team-owner {
+    color: #e5bd68;
+    text-shadow: 0 0 10px rgba(229, 189, 104, 0.25);
+}
+
+@media (max-width: 768px) {
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-card {
+        padding: 22px;
+    }
+
+    .team-card-header h3 {
+        font-size: 19px;
+    }
+}
