@@ -19,3 +19,5 @@ Zachovej strukturu složek a názvy souborů.
 
 POZNÁMKA
 Google Fonts a ilustrační fotografie se načítají z externích zdrojů, takže pro jejich zobrazení je potřeba internet.
+
+© 2026 Wolfex. Všechna práva vyhrazena.
