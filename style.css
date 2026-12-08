@@ -228,3 +228,135 @@
       .footer-top { flex-wrap: wrap; }
       .footer-bottom { flex-direction: column; }
     }
+/* =================================
+   🎄 ELITE RP – CHRISTMAS THEME 🎄
+================================= */
+:root {
+  --christmas-gold: #d9b85f;
+  --christmas-red: #a82d38;
+  --christmas-green: #193522;
+}
+/* Vánoční pozadí */
+body {
+  background-image:
+    radial-gradient(circle at 10% 10%, rgba(35,90,52,.12), transparent 35%),
+    radial-gradient(circle at 90% 50%, rgba(168,45,56,.07), transparent 35%);
+}
+/* Zlaté nadpisy */
+.accent,
+.hero h1 span {
+  color: var(--christmas-gold);
+  text-shadow: 0 0 18px rgba(217,184,95,.15);
+}
+/* Vánoční tlačítka */
+.btn-primary {
+  background: linear-gradient(135deg, #f0d47c, #b88e3c);
+  color: #171307;
+  box-shadow: 0 8px 25px rgba(217,184,95,.18);
+}
+.btn-primary:hover {
+  background: linear-gradient(135deg, #ffe9a2, #d9b85f);
+  transform: translateY(-3px);
+}
+/* Navigace */
+.topbar.scrolled {
+  background: rgba(8,15,11,.95);
+  border-bottom: 1px solid rgba(217,184,95,.2);
+  backdrop-filter: blur(15px);
+}
+/* Vánoční karty */
+.feature-card,
+.role-card,
+.faq-item {
+  border-color: rgba(217,184,95,.18);
+}
+.feature-card:hover,
+.faq-item.active {
+  border-color: var(--christmas-gold);
+  box-shadow: 0 10px 30px rgba(217,184,95,.08);
+}
+/* Vánoční ticker */
+.ticker {
+  background: linear-gradient(90deg, #102018, #1b3021, #102018);
+  border-color: rgba(217,184,95,.25);
+  color: var(--christmas-gold);
+}
+/* Vánoční sekce připojení */
+.join-box {
+  background:
+    radial-gradient(circle at 90% 20%, rgba(168,45,56,.15), transparent 35%),
+    linear-gradient(135deg, #17271b, #101811);
+  border-color: rgba(217,184,95,.3);
+}
+/* Vánoční footer */
+footer {
+  border-top: 1px solid rgba(217,184,95,.2);
+  background: #070d09;
+}
+/* Vánoční světýlka */
+.christmas-lights {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 24px;
+  z-index: 100;
+  display: flex;
+  justify-content: space-around;
+  pointer-events: none;
+  border-top: 2px solid #263d2b;
+}
+.christmas-lights span {
+  width: 9px;
+  height: 14px;
+  margin-top: 5px;
+  border-radius: 50%;
+  background: #d9b85f;
+  box-shadow: 0 0 12px currentColor;
+  animation: christmasLight 1.5s infinite alternate;
+}
+.christmas-lights span:nth-child(2n) {
+  background: #b52e39;
+  animation-delay: .4s;
+}
+.christmas-lights span:nth-child(3n) {
+  background: #398b54;
+  animation-delay: .8s;
+}
+@keyframes christmasLight {
+  from { opacity: .45; }
+  to { opacity: 1; }
+}
+/* Sněžení */
+.snow-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 15;
+}
+.snowflake {
+  position: absolute;
+  top: -20px;
+  color: white;
+  opacity: .75;
+  text-shadow: 0 0 8px white;
+  animation: snowfall linear infinite;
+}
+@keyframes snowfall {
+  0% {
+    transform: translateY(-20px) translateX(0);
+  }
+  100% {
+    transform: translateY(110vh) translateX(60px);
+  }
+}
+/* Omezení animací */
+@media (prefers-reduced-motion: reduce) {
+  .snow-container {
+    display: none;
+  }
+  .christmas-lights span {
+    animation: none;
+  }
+}
