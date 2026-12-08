@@ -9,7 +9,15 @@
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 </head>
-<body>
+<body> <!-- Vánoční světýlka -->
+<div class="christmas-lights" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+</div>
+
+<!-- Vánoční sněžení -->
+<div class="snow-container" id="snowContainer" aria-hidden="true"></div> 
   <header class="topbar" id="topbar">
     <div class="container nav">
       <a class="brand" href="#domu" aria-label="ELITE RP — domů">
@@ -29,6 +37,8 @@
       </div>
     </div>
   </header>
+<!-- Vánoční efekty -->
+<script src="christmas.js" defer></script>
 
   <main>
     <section class="hero" id="domu">
