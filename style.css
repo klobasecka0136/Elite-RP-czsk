@@ -360,3 +360,88 @@ footer {
     animation: none;
   }
 }
+
+/* =================================
+   VÁNOČNÍ BARVY – ELITE RP
+================================= */
+
+:root {
+    --christmas-red: #b82032;
+    --christmas-dark-red: #751522;
+    --christmas-green: #126b45;
+    --christmas-dark-green: #083d2b;
+    --christmas-gold: #e5bd68;
+    --christmas-white: #fffaf0;
+}
+
+/* Pozadí stránky */
+body {
+    background-color: #080f0c;
+}
+
+/* Nadpisy */
+h1, h2, h3 {
+    color: var(--christmas-white);
+    text-shadow: 0 0 15px rgba(229, 189, 104, 0.18);
+}
+
+/* Zvýraznění textu */
+.highlight,
+.accent {
+    color: var(--christmas-gold);
+}
+
+/* Tlačítka */
+.btn-primary {
+    background: linear-gradient(
+        135deg,
+        var(--christmas-red),
+        var(--christmas-dark-red)
+    );
+    border: 1px solid var(--christmas-gold);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(
+        135deg,
+        var(--christmas-green),
+        var(--christmas-dark-green)
+    );
+    border-color: var(--christmas-gold);
+}
+
+/* Karty */
+.feature-card,
+.roleplay-card {
+    border-color: rgba(229, 189, 104, 0.25);
+}
+
+.feature-card:hover,
+.roleplay-card:hover {
+    border-color: var(--christmas-gold);
+}
+
+/* Navigace */
+nav a:hover {
+    color: var(--christmas-gold);
+}
+
+/* Oddělovače */
+hr {
+    border-color: rgba(229, 189, 104, 0.35);
+}
+
+/* FAQ */
+.faq-item {
+    border-color: rgba(229, 189, 104, 0.25);
+}
+
+.faq-item:hover {
+    border-color: var(--christmas-red);
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid rgba(229, 189, 104, 0.3);
+}
