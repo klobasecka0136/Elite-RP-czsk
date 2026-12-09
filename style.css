@@ -697,3 +697,26 @@ section h2 {
         bottom: 10px;
     }
 }
+/* YOUTUBE – SKRYTÝ PŘEHRÁVAČ */
+#music-player {
+    position: fixed !important;
+    left: -10000px !important;
+    top: 0 !important;
+    width: 200px !important;
+    height: 150px !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+}
+
+#music-player iframe {
+    width: 200px !important;
+    height: 150px !important;
+    border: 0 !important;
+}
+
+/* MALÝ HUDEBNÍ PANEL */
+.music-player {
+    width: 220px !important;
+    padding: 12px !important;
+}
