@@ -1,344 +1,475 @@
+```html
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090b10">
-  <meta name="description" content="ELITE RP — československý FiveM roleplay server. Tvůj příběh začíná právě teď.">
-  <title>ELITE RP — CZ/SK FiveM Roleplay</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090b10">
+    <meta name="description" content="ELITE RP — československý FiveM roleplay server. Tvůj příběh začíná právě teď.">
+
+    <title>ELITE RP — CZ/SK FiveM Roleplay</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 </head>
 
 <body>
 
-<!-- ELITE RP MUSIC PLAYER -->
-<div class="music-player">
+    <!-- HUDEBNÍ PŘEHRÁVAČ -->
+    <div class="music-player">
 
-    <div class="music-info">
-        <span class="music-icon">♫</span>
-        <div>
-            <strong>ELITE RP MUSIC</strong>
-            <small>Hudba na pozadí</small>
-        </div>
-    </div>
-
-    <div id="music-player" aria-hidden="true"></div>
-
-    <button id="music-toggle" type="button">
-        ▶ Přehrát hudbu
-    </button>
-
-    <div class="volume-control">
-        <span>🔈</span>
-        <input type="range" id="volume-slider" min="0" max="100" value="35">
-        <span>🔊</span>
-        <span id="volume-value">35 %</span>
-    </div>
-
-</div>
-
-<!-- VÁNOČNÍ SVĚTÝLKA -->
-<div class="christmas-lights" aria-hidden="true">
-    <span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span>
-</div>
-
-<!-- VÁNOČNÍ SNĚŽENÍ -->
-<div class="snow-container" id="snowContainer" aria-hidden="true"></div>
-    <div class="music-info">
-        <span class="music-icon">♫</span>
-
-        <div>
-            <strong>ELITE RP MUSIC</strong>
-            <small>Hudba na pozadí</small>
-        </div>
-    </div>
-
-    <div id="music-player" aria-hidden="true"></div>
-
-    <button id="music-toggle" type="button">
-        ▶ Přehrát hudbu
-    </button>
-
-    <div class="volume-control">
-        <span>🔈</span>
-
-        <input
-            type="range"
-            id="volume-slider"
-            min="0"
-            max="100"
-            value="35"
-        >
-
-        <span>🔊</span>
-        <span id="volume-value">35 %</span>
-    </div>
-
-</div>
-
-<!-- YouTube API musí být načteno až po script.js -->
-<script src="script.js"></script>
-<script src="https://www.youtube.com/iframe_api"></script>
-<body> <!-- Vánoční světýlka -->
-<div class="christmas-lights" aria-hidden="true">
-    <span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span>
-</div>
-
-<!-- Vánoční sněžení -->
-<div class="snow-container" id="snowContainer" aria-hidden="true"></div> 
-  <header class="topbar" id="topbar">
-    <div class="container nav">
-      <a class="brand" href="#domu" aria-label="ELITE RP — domů">
-        <span class="brand-mark">E</span>
-        <span>ELITE RP<small>CZ / SK ROLEPLAY</small></span>
-      </a>
-      <nav class="nav-links" id="navLinks" aria-label="Hlavní navigace">
-        <a href="#domu">Domů</a>
-        <a href="#vyhody">Výhody</a>
-        <a href="#o-serveru">O serveru</a>
-        <a href="#role">Roleplay</a>
-        <a href="#faq">FAQ</a>
-        <a href="#team">Team</a>
-      </nav>
-      <div class="nav-actions">
-        <a class="btn btn-primary" href="#pripojit">Připojit se <span>↗</span></a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Otevřít navigaci" aria-expanded="false">☰</button>
-      </div>
-    </div>
-  </header>
-<!-- Vánoční efekty -->
-<script src="christmas.js" defer></script>
-
-  <main>
-    <section class="hero" id="domu">
-      <div class="container">
-        <div class="hero-content">
-          <div class="hero-tag"><span class="live-dot"></span> Československá FiveM komunita</div>
-          <h1>Vstup do <span>ELITE RP.</span></h1>
-          <p class="hero-copy">Město plné příležitostí, příběhů a rozhodnutí. Vybuduj si vlastní život, poznej nové lidi a napiš příběh, na který se nezapomíná.</p>
-          <div class="hero-buttons">
-            <a class="btn btn-primary" href="#pripojit">Začít hrát <span>↗</span></a>
-            <a class="btn btn-outline" href="#o-serveru">Poznat server <span>↓</span></a>
-          </div>
-          <div class="hero-foot">
-            <span><i></i> CZ / SK komunita</span>
-            <span><i></i> Vlastní příběh</span>
-            <span><i></i> FiveM roleplay</span>
-          </div>
-        </div>
-      </div>
-      <div class="hero-stamp"><div><strong>RP</strong>YOUR<br>STORY<br>STARTS HERE</div></div>
-    </section>
-
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <span>ELITE RP <b>✦</b> TVŮJ PŘÍBĚH <b>✦</b> CZ / SK ROLEPLAY <b>✦</b> VSTUP DO MĚSTA <b>✦</b> ELITE RP <b>✦</b> TVŮJ PŘÍBĚH <b>✦</b> CZ / SK ROLEPLAY <b>✦</b> VSTUP DO MĚSTA <b>✦</b></span>
-        <span>ELITE RP <b>✦</b> TVŮJ PŘÍBĚH <b>✦</b> CZ / SK ROLEPLAY <b>✦</b> VSTUP DO MĚSTA <b>✦</b> ELITE RP <b>✦</b> TVŮJ PŘÍBĚH <b>✦</b> CZ / SK ROLEPLAY <b>✦</b> VSTUP DO MĚSTA <b>✦</b></span>
-      </div>
-    </div>
-
-    <section class="section" id="vyhody">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Proč ELITE RP</span>
-          <h2>Víc než jen <span class="accent">hra.</span></h2>
-          <p>Každé rozhodnutí může změnit tvůj příběh. Najdi si vlastní cestu a staň se součástí živého města.</p>
-        </div>
-        <div class="features-grid">
-          <article class="feature-card reveal">
-            <span class="feature-number">01</span><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div>
-            <h3>Živý svět</h3><p>Prozkoumávej město, objevuj nové možnosti a vytvářej situace, které dávají každému dni nový smysl.</p>
-          </article>
-          <article class="feature-card reveal">
-            <span class="feature-number">02</span><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></div>
-            <h3>Propracované RP</h3><p>Dej prostor kvalitním interakcím, promyšleným postavám a příběhům, které vznikají společně.</p>
-          </article>
-          <article class="feature-card reveal">
-            <span class="feature-number">03</span><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-            <h3>Komunita</h3><p>Poznej další hráče, spolupracuj, buduj vztahy a staň se součástí CZ/SK roleplay komunity.</p>
-          </article>
-          <article class="feature-card reveal">
-            <span class="feature-number">04</span><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 17h14l1-5-2-5H6l-2 5z"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="16.5" cy="17.5" r="2"/><path d="M4 12h16"/></svg></div>
-            <h3>Auta a styl</h3><p>Užij si automobilovou kulturu, uprav si svůj vůz a najdi styl, který tě bude ve městě reprezentovat.</p>
-          </article>
-          <article class="feature-card reveal">
-            <span class="feature-number">05</span><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M7 7V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2M3 12h18m-11 0v2h4v-2"/></svg></div>
-            <h3>Práce a podnikání</h3><p>Vybuduj kariéru, rozjeď vlastní podnikání nebo si najdi práci, která tě bude bavit.</p>
-          </article>
-          <article class="feature-card reveal">
-            <span class="feature-number">06</span><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg></div>
-            <h3>Nové možnosti</h3><p>Každá postava může mít jiný cíl. Je jen na tobě, jakou stopu v našem městě zanecháš.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section about" id="o-serveru">
-      <div class="container about-grid">
-        <div class="about-visual reveal"><div class="about-image"></div><div class="about-outline"></div><div class="about-badge">Tvoje město. Tvoje pravidla.</div></div>
-        <div class="about-copy reveal">
-          <span class="eyebrow">Vítej ve městě</span>
-          <h2>Tady začíná <span class="accent">tvůj příběh.</span></h2>
-          <p>ELITE RP je projekt zaměřený na českou a slovenskou FiveM komunitu. Chceme vytvořit prostředí, ve kterém mají hráči prostor rozvíjet své postavy, tvořit kvalitní RP a společně budovat příběhy.</p>
-          <p>Ať už chceš pomáhat ostatním, podnikat, poznávat město nebo se vydat vlastní cestou, začít můžeš právě tady.</p>
-          <ul class="check-list">
-            <li>Prostor pro vlastní příběhy a postavy</li>
-            <li>Legální i nelegální herní cesty</li>
-            <li>Roleplay pro české a slovenské hráče</li>
-            <li>Důraz na respekt a férovou hru</li>
-          </ul>
-          <a class="btn btn-primary" href="#pripojit">Chci do města <span>↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="role">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Najdi svou cestu</span>
-          <h2>Jaký život <span class="accent">si vybereš?</span></h2>
-          <p>Vytvoř si postavu, najdi své místo a rozhodni, jakou roli budeš ve městě hrát.</p>
-        </div>
-        <div class="roles-grid">
-          <article class="role-card reveal"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=80" alt="Městská policie" loading="lazy"><div><h3>Policejní složky</h3><p>Chraň město a dohlížej na pořádek.</p></div></article>
-          <article class="role-card reveal"><img src="https://images.unsplash.com/photo-1587745416684-47953f16f02f?auto=format&fit=crop&w=700&q=80" alt="Zdravotnická služba" loading="lazy"><div><h3>Záchranné složky</h3><p>Pomáhej lidem, když tě nejvíc potřebují.</p></div></article>
-          <article class="role-card reveal"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=80" alt="Autoservis" loading="lazy"><div><h3>Mechanici</h3><p>Proměň svou vášeň pro auta v kariéru.</p></div></article>
-          <article class="role-card reveal"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=80" alt="Život ve městě" loading="lazy"><div><h3>Občané a podnikatelé</h3><p>Buduj vztahy, podnikání a vlastní budoucnost.</p></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="join" id="pripojit">
-      <div class="container join-box">
-        <div class="reveal">
-          <span class="eyebrow">Další krok je na tobě</span>
-          <h2>Město čeká.<br><span class="accent">Přidáš se?</span></h2>
-          <p>Připoj se k naší komunitě na Discordu, zjisti aktuální informace a připrav se na svůj nový příběh v ELITE RP.</p>
-        </div>
-        <div class="join-actions reveal">
-          <!-- Nahraď # skutečným Discord pozvánkovým odkazem -->
-          <a class="btn btn-primary" href="https://discord.gg/jRTEMxa98A" data-placeholder-link="discord">Připojit na Discord <span>↗</span></a>
-          <!-- Nahraď adresu níže skutečným FiveM connect odkazem -->
-          <a class="btn btn-outline" href="#" data-placeholder-link="fivem">Připojit na FiveM <span>↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="faq">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Časté dotazy</span>
-          <h2>Co potřebuješ <span class="accent">vědět?</span></h2>
-          <p>Rychlé odpovědi na otázky, které tě před vstupem do města mohou zajímat.</p>
-        </div>
-        <div class="faq-wrap reveal">
-          <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Co je ELITE RP?</span><span>+</span></button><div class="faq-answer"><p>ELITE RP je FiveM roleplay projekt určený českým a slovenským hráčům. Jeho cílem je nabídnout prostor pro společné hraní a tvorbu příběhů.</p></div></div>
-          <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Jak se můžu připojit?</span><span>+</span></button><div class="faq-answer"><p>Začni připojením na náš Discord. Najdeš tam aktuální informace, pravidla a postup pro vstup na server.</p></div></div>
-          <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Musím znát pravidla roleplay?</span><span>+</span></button><div class="faq-answer"><p>Před hraním se seznam s pravidly serveru. Pomohou ti lépe pochopit prostředí a přispějí k příjemnému zážitku pro všechny.</p></div></div>
-          <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Kde najdu novinky a oznámení?</span><span>+</span></button><div class="faq-answer"><p>Aktuální novinky, oznámení a důležité informace budou zveřejňovány na oficiálním Discordu projektu.</p></div></div>
-        </div>
-      </div>
-    </section>
-    
-<!-- TEAM ELITE RP -->
-<section class="section team-section" id="team">
-    <div class="container">
-
-        <div class="section-head reveal">
-            <span class="eyebrow">Lidé za projektem</span>
-            <h2>Seznam našeho <span class="accent">teamu.</span></h2>
-            <p>Poznej tým, který stojí za ELITE RP.</p>
-        </div>
-
-        <div class="team-grid">
-
-            <!-- ADMIN TEAM -->
-            <div class="team-card reveal">
-                <div class="team-card-header">
-                    <span class="team-icon">♛</span>
-                    <h3>ADMIN TEAM</h3>
-                </div>
-
-                <div class="team-list">
-                    <div class="team-member">
-                        <span>Owner</span>
-                        <strong class="team-owner">wolfexiiik</strong>
-                    </div>
-
-                    <div class="team-member">
-                        <span>Co-Owner</span>
-                        <strong>Nikdo</strong>
-                    </div>
-                  <div class="team-member">
-                        <span>vedení</span>
-                        <strong>Nikdo</strong>
-                    </div>
-                  
-                    <div class="team-member">
-                        <span>Director of Staff</span>
-                        <strong>Nikdo</strong>
-                    </div>
-
-                    <div class="team-member">
-                        <span>Head of Staff</span>
-                        <strong>Nikdo</strong>
-                    </div>
-                </div>
+        <div class="music-info">
+            <span class="music-icon">♫</span>
+            <div>
+                <strong>ELITE RP MUSIC</strong>
+                <small>Hudba na pozadí</small>
             </div>
+        </div>
 
-            <!-- DEVELOPER TEAM -->
-            <div class="team-card reveal">
-                <div class="team-card-header">
-                    <span class="team-icon">⚙</span>
-                    <h3>DEVELOPER TEAM</h3>
-                </div>
+        <div id="music-player" aria-hidden="true"></div>
 
-                <div class="team-list">
-                    <div class="team-member">
-                        <span>Developer</span>
-                        <strong class="team-owner">wolfexiiik</strong>
-                    </div>
+        <button id="music-toggle" type="button">
+            ▶ Přehrát hudbu
+        </button>
 
-                    <div class="team-member">
-                        <span>Car Developer</span>
-                        <strong class="team-owner">wolfexiiik</strong>
-                    </div>
+        <div class="volume-control">
+            <span>🔈</span>
+            <input type="range" id="volume-slider" min="0" max="100" value="35">
+            <span>🔊</span>
+            <span id="volume-value">35 %</span>
+        </div>
 
-                    <div class="team-member">
-                        <span>Web Developer</span>
-                        <strong class="team-owner">wolfexiiik</strong>
-                    </div>
-                </div>
+    </div>
+
+    <!-- VÁNOČNÍ SVĚTÝLKA -->
+    <div class="christmas-lights" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- VÁNOČNÍ SNĚŽENÍ -->
+    <div class="snow-container" id="snowContainer" aria-hidden="true"></div>
+
+
+    <!-- HEADER -->
+    <header class="topbar" id="topbar">
+        <div class="container nav">
+
+            <a class="brand" href="#domu" aria-label="ELITE RP — domů">
+                <span class="brand-mark">E</span>
+                <span>ELITE RP<small>CZ / SK ROLEPLAY</small></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks" aria-label="Hlavní navigace">
+                <a href="#domu">Domů</a>
+                <a href="#vyhody">Výhody</a>
+                <a href="#o-serveru">O serveru</a>
+                <a href="#role">Roleplay</a>
+                <a href="#faq">FAQ</a>
+                <a href="#team">Team</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a class="btn btn-primary" href="#pripojit">Připojit se <span>↗</span></a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Otevřít navigaci" aria-expanded="false">☰</button>
             </div>
 
         </div>
-    </div>
-</section>
+    </header>
 
-  </main>
 
-  <footer>
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <a class="brand" href="#domu"><span class="brand-mark">E</span><span>ELITE RP<small>CZ / SK ROLEPLAY</small></span></a>
-          <p>Tvůj příběh. Tvoje rozhodnutí. Tvoje město. Staň se součástí ELITE RP.</p>
+    <main>
+
+        <!-- DOMŮ -->
+        <section class="hero" id="domu">
+            <div class="container">
+                <div class="hero-content">
+
+                    <div class="hero-tag">
+                        <span class="live-dot"></span>
+                        Československá FiveM komunita
+                    </div>
+
+                    <h1>Vstup do <span>ELITE RP.</span></h1>
+
+                    <p class="hero-copy">
+                        Město plné příležitostí, příběhů a rozhodnutí.
+                        Vybuduj si vlastní život, poznej nové lidi
+                        a napiš příběh, na který se nezapomíná.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a class="btn btn-primary" href="#pripojit">Začít hrát <span>↗</span></a>
+                        <a class="btn btn-outline" href="#o-serveru">Poznat server <span>↓</span></a>
+                    </div>
+
+                    <div class="hero-foot">
+                        <span><i></i> CZ / SK komunita</span>
+                        <span><i></i> Vlastní příběh</span>
+                        <span><i></i> FiveM roleplay</span>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="hero-stamp">
+                <div><strong>RP</strong>YOUR<br>STORY<br>STARTS HERE</div>
+            </div>
+        </section>
+
+
+        <!-- TICKER -->
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <span>ELITE RP <b>✦</b> TVŮJ PŘÍBĚH <b>✦</b> CZ / SK ROLEPLAY <b>✦</b> VSTUP DO MĚSTA <b>✦</b> ELITE RP <b>✦</b> TVŮJ PŘÍBĚH <b>✦</b> CZ / SK ROLEPLAY <b>✦</b> VSTUP DO MĚSTA <b>✦</b></span>
+                <span>ELITE RP <b>✦</b> TVŮJ PŘÍBĚH <b>✦</b> CZ / SK ROLEPLAY <b>✦</b> VSTUP DO MĚSTA <b>✦</b> ELITE RP <b>✦</b> TVŮJ PŘÍBĚH <b>✦</b> CZ / SK ROLEPLAY <b>✦</b> VSTUP DO MĚSTA <b>✦</b></span>
+            </div>
         </div>
-        <div class="footer-links"><h4>Navigace</h4><a href="#domu">Domů</a><a href="#vyhody">Výhody</a><a href="#o-serveru">O serveru</a><a href="#role">Roleplay</a></div>
-        <div class="footer-links"><h4>Komunita</h4><a href="#pripojit">Discord</a><a href="#faq">Časté dotazy</a><a href="#pripojit">Připojit se</a></div>
-      </div>
-      <div class="footer-bottom">
-        <span>© 2026 <strong>ELITE RP</strong>. Všechna práva vyhrazena.</span>
-        <span>Web vytvořil <span class="wolfex">WOLFEX</span> · Všechna práva vyhrazena.</span>
-      </div>
-    </div>
-  </footer>
 
-  <script src="script.js" defer></script>
+
+        <!-- VÝHODY -->
+        <section class="section" id="vyhody">
+            <div class="container">
+
+                <div class="section-head reveal">
+                    <span class="eyebrow">Proč ELITE RP</span>
+                    <h2>Víc než jen <span class="accent">hra.</span></h2>
+                    <p>Každé rozhodnutí může změnit tvůj příběh. Najdi si vlastní cestu a staň se součástí živého města.</p>
+                </div>
+
+                <div class="features-grid">
+
+                    <article class="feature-card reveal">
+                        <span class="feature-number">01</span>
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>
+                            </svg>
+                        </div>
+                        <h3>Živý svět</h3>
+                        <p>Prozkoumávej město, objevuj nové možnosti a vytvářej situace, které dávají každému dni nový smysl.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <span class="feature-number">02</span>
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5z"/>
+                                <path d="m8.5 12 2.2 2.2 4.8-5"/>
+                            </svg>
+                        </div>
+                        <h3>Propracované RP</h3>
+                        <p>Dej prostor kvalitním interakcím, promyšleným postavám a příběhům, které vznikají společně.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <span class="feature-number">03</span>
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <h3>Komunita</h3>
+                        <p>Poznej další hráče, spolupracuj, buduj vztahy a staň se součástí CZ/SK roleplay komunity.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <span class="feature-number">04</span>
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M5 17h14l1-5-2-5H6l-2 5z"/>
+                                <circle cx="7.5" cy="17.5" r="2"/>
+                                <circle cx="16.5" cy="17.5" r="2"/>
+                                <path d="M4 12h16"/>
+                            </svg>
+                        </div>
+                        <h3>Auta a styl</h3>
+                        <p>Užij si automobilovou kulturu, uprav si svůj vůz a najdi styl, který tě bude ve městě reprezentovat.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <span class="feature-number">05</span>
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <rect x="3" y="7" width="18" height="13" rx="2"/>
+                                <path d="M7 7V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2M3 12h18m-11 0v2h4v-2"/>
+                            </svg>
+                        </div>
+                        <h3>Práce a podnikání</h3>
+                        <p>Vybuduj kariéru, rozjeď vlastní podnikání nebo si najdi práci, která tě bude bavit.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <span class="feature-number">06</span>
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M12 3v18M3 12h18"/>
+                                <circle cx="12" cy="12" r="9"/>
+                            </svg>
+                        </div>
+                        <h3>Nové možnosti</h3>
+                        <p>Každá postava může mít jiný cíl. Je jen na tobě, jakou stopu v našem městě zanecháš.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- O SERVERU -->
+        <section class="section about" id="o-serveru">
+            <div class="container about-grid">
+
+                <div class="about-visual reveal">
+                    <div class="about-image"></div>
+                    <div class="about-outline"></div>
+                    <div class="about-badge">Tvoje město. Tvoje pravidla.</div>
+                </div>
+
+                <div class="about-copy reveal">
+                    <span class="eyebrow">Vítej ve městě</span>
+                    <h2>Tady začíná <span class="accent">tvůj příběh.</span></h2>
+
+                    <p>ELITE RP je projekt zaměřený na českou a slovenskou FiveM komunitu. Chceme vytvořit prostředí, ve kterém mají hráči prostor rozvíjet své postavy, tvořit kvalitní RP a společně budovat příběhy.</p>
+
+                    <p>Ať už chceš pomáhat ostatním, podnikat, poznávat město nebo se vydat vlastní cestou, začít můžeš právě tady.</p>
+
+                    <ul class="check-list">
+                        <li>Prostor pro vlastní příběhy a postavy</li>
+                        <li>Legální i nelegální herní cesty</li>
+                        <li>Roleplay pro české a slovenské hráče</li>
+                        <li>Důraz na respekt a férovou hru</li>
+                    </ul>
+
+                    <a class="btn btn-primary" href="#pripojit">Chci do města <span>↗</span></a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ROLEPLAY -->
+        <section class="section" id="role">
+            <div class="container">
+
+                <div class="section-head reveal">
+                    <span class="eyebrow">Najdi svou cestu</span>
+                    <h2>Jaký život <span class="accent">si vybereš?</span></h2>
+                    <p>Vytvoř si postavu, najdi své místo a rozhodni, jakou roli budeš ve městě hrát.</p>
+                </div>
+
+                <div class="roles-grid">
+
+                    <article class="role-card reveal">
+                        <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=80" alt="Městská policie" loading="lazy">
+                        <div><h3>Policejní složky</h3><p>Chraň město a dohlížej na pořádek.</p></div>
+                    </article>
+
+                    <article class="role-card reveal">
+                        <img src="https://images.unsplash.com/photo-1587745416684-47953f16f02f?auto=format&fit=crop&w=700&q=80" alt="Zdravotnická služba" loading="lazy">
+                        <div><h3>Záchranné složky</h3><p>Pomáhej lidem, když tě nejvíc potřebují.</p></div>
+                    </article>
+
+                    <article class="role-card reveal">
+                        <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=80" alt="Autoservis" loading="lazy">
+                        <div><h3>Mechanici</h3><p>Proměň svou vášeň pro auta v kariéru.</p></div>
+                    </article>
+
+                    <article class="role-card reveal">
+                        <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=80" alt="Život ve městě" loading="lazy">
+                        <div><h3>Občané a podnikatelé</h3><p>Buduj vztahy, podnikání a vlastní budoucnost.</p></div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PŘIPOJIT SE -->
+        <section class="join" id="pripojit">
+            <div class="container join-box">
+
+                <div class="reveal">
+                    <span class="eyebrow">Další krok je na tobě</span>
+                    <h2>Město čeká.<br><span class="accent">Přidáš se?</span></h2>
+                    <p>Připoj se k naší komunitě na Discordu, zjisti aktuální informace a připrav se na svůj nový příběh v ELITE RP.</p>
+                </div>
+
+                <div class="join-actions reveal">
+                    <a class="btn btn-primary" href="https://discord.gg/jRTEMxa98A">Připojit na Discord <span>↗</span></a>
+                    <a class="btn btn-outline" href="#" data-placeholder-link="fivem">Připojit na FiveM <span>↗</span></a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FAQ -->
+        <section class="section" id="faq">
+            <div class="container">
+
+                <div class="section-head reveal">
+                    <span class="eyebrow">Časté dotazy</span>
+                    <h2>Co potřebuješ <span class="accent">vědět?</span></h2>
+                    <p>Rychlé odpovědi na otázky, které tě před vstupem do města mohou zajímat.</p>
+                </div>
+
+                <div class="faq-wrap reveal">
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false"><span>Co je ELITE RP?</span><span>+</span></button>
+                        <div class="faq-answer"><p>ELITE RP je FiveM roleplay projekt určený českým a slovenským hráčům. Jeho cílem je nabídnout prostor pro společné hraní a tvorbu příběhů.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false"><span>Jak se můžu připojit?</span><span>+</span></button>
+                        <div class="faq-answer"><p>Začni připojením na náš Discord. Najdeš tam aktuální informace, pravidla a postup pro vstup na server.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false"><span>Musím znát pravidla roleplay?</span><span>+</span></button>
+                        <div class="faq-answer"><p>Před hraním se seznam s pravidly serveru. Pomohou ti lépe pochopit prostředí a přispějí k příjemnému zážitku pro všechny.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false"><span>Kde najdu novinky a oznámení?</span><span>+</span></button>
+                        <div class="faq-answer"><p>Aktuální novinky, oznámení a důležité informace budou zveřejňovány na oficiálním Discordu projektu.</p></div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- TEAM ELITE RP -->
+        <section class="section team-section" id="team">
+            <div class="container">
+
+                <div class="section-head reveal">
+                    <span class="eyebrow">Lidé za projektem</span>
+                    <h2>Seznam našeho <span class="accent">teamu.</span></h2>
+                    <p>Poznej tým, který stojí za ELITE RP.</p>
+                </div>
+
+                <div class="team-grid">
+
+                    <!-- ADMIN TEAM -->
+                    <div class="team-card reveal">
+                        <div class="team-card-header">
+                            <span class="team-icon">♛</span>
+                            <h3>ADMIN TEAM</h3>
+                        </div>
+
+                        <div class="team-list">
+                            <div class="team-member">
+                                <span>Owner</span>
+                                <strong class="team-owner">wolfexiiik</strong>
+                            </div>
+
+                            <div class="team-member">
+                                <span>Co-Owner</span>
+                                <strong>Nikdo</strong>
+                            </div>
+
+                            <div class="team-member">
+                                <span>Vedení</span>
+                                <strong>Nikdo</strong>
+                            </div>
+
+                            <div class="team-member">
+                                <span>Director of Staff</span>
+                                <strong>Nikdo</strong>
+                            </div>
+
+                            <div class="team-member">
+                                <span>Head of Staff</span>
+                                <strong>Nikdo</strong>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- DEVELOPER TEAM -->
+                    <div class="team-card reveal">
+                        <div class="team-card-header">
+                            <span class="team-icon">⚙</span>
+                            <h3>DEVELOPER TEAM</h3>
+                        </div>
+
+                        <div class="team-list">
+                            <div class="team-member">
+                                <span>Developer</span>
+                                <strong class="team-owner">wolfexiiik</strong>
+                            </div>
+
+                            <div class="team-member">
+                                <span>Car Developer</span>
+                                <strong class="team-owner">wolfexiiik</strong>
+                            </div>
+
+                            <div class="team-member">
+                                <span>Web Developer</span>
+                                <strong class="team-owner">wolfexiiik</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+
+            <div class="footer-top">
+
+                <div class="footer-brand">
+                    <a class="brand" href="#domu">
+                        <span class="brand-mark">E</span>
+                        <span>ELITE RP<small>CZ / SK ROLEPLAY</small></span>
+                    </a>
+
+                    <p>Tvůj příběh. Tvoje rozhodnutí. Tvoje město. Staň se součástí ELITE RP.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Navigace</h4>
+                    <a href="#domu">Domů</a>
+                    <a href="#vyhody">Výhody</a>
+                    <a href="#o-serveru">O serveru</a>
+                    <a href="#role">Roleplay</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Komunita</h4>
+                    <a href="#pripojit">Discord</a>
+                    <a href="#faq">Časté dotazy</a>
+                    <a href="#pripojit">Připojit se</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 <strong>ELITE RP</strong>. Všechna práva vyhrazena.</span>
+                <span>Web vytvořil <span class="wolfex">WOLFEX</span> · Všechna práva vyhrazena.</span>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="script.js" defer></script>
+    <script src="christmas.js" defer></script>
+
 </body>
 </html>
+```
