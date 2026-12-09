@@ -598,3 +598,111 @@ section h2 {
         font-size: 19px;
     }
 }
+/* =================================
+   ELITE RP MUSIC PLAYER
+================================= */
+
+.music-player {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    left: auto;
+    top: auto;
+
+    z-index: 99999;
+    width: 300px;
+    padding: 18px;
+
+    border: 1px solid rgba(190, 255, 40, 0.35);
+    border-radius: 15px;
+
+    background: rgba(10, 13, 19, 0.96);
+    color: white;
+
+    box-shadow: 0 0 25px rgba(190, 255, 40, 0.12);
+
+    font-family: inherit;
+}
+
+.music-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.music-info strong {
+    display: block;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.music-info small {
+    color: #aaa;
+    font-size: 11px;
+}
+
+.music-icon {
+    color: #c6ff32;
+    font-size: 30px;
+}
+
+#music-player {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#music-player iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+}
+
+#music-toggle {
+    width: 100%;
+    padding: 11px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #c6ff32;
+    color: #10130a;
+
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#music-toggle:hover {
+    background: #dcff83;
+    transform: translateY(-2px);
+}
+
+.volume-control {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 13px;
+    font-size: 12px;
+}
+
+.volume-control input {
+    flex: 1;
+    accent-color: #c6ff32;
+    cursor: pointer;
+}
+
+#volume-value {
+    min-width: 35px;
+    text-align: right;
+}
+
+/* MOBIL */
+
+@media (max-width: 480px) {
+    .music-player {
+        width: calc(100% - 40px);
+        right: 20px;
+        bottom: 12px;
+    }
+}
