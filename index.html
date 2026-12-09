@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite RP | Los Angeles</title>
+    <meta name="description" content="Elite Roleplay - Prémiový GTA V Roleplay server v Los Angeles. Připoj se k nejlepšímu RP zážitku.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Particle Canvas -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-elite">ELITE</span>
+                <span class="logo-rp">RP</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Domů</a></li>
+                <li><a href="#about" class="nav-link">O serveru</a></li>
+                <li><a href="#a-team" class="nav-link">A-Team</a></li>
+                <li><a href="#dev-team" class="nav-link">Dev-Team</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#join" class="nav-link cta-nav">Připojit se</a></li>
+            </ul>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">LOS ANGELES • 2024</div>
+            <h1 class="hero-title">
+                <span class="title-line">Vítej v</span>
+                <span class="title-main">ELITE RP</span>
+            </h1>
+            <p class="hero-subtitle">Prémiový Roleplay server v srdci Los Angeles.<br>Nejvyšší úroveň roleplayu, realistická ekonomika a nezapomenutelné příběhy.</p>
+            <div class="hero-buttons">
+                <a href="#join" class="btn btn-primary">
+                    <span>Připojit se na server</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#about" class="btn btn-secondary">Zjistit více</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="150">0</span>
+                    <span class="stat-label">Slotů</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="98">0</span>
+                    <span class="stat-label">Online</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="24">0</span>
+                    <span class="stat-label">/7 Podpora</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <span>Scrolluj dolů</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">O NÁS</span>
+                <h2 class="section-title">Proč Elite RP?</h2>
+                <p class="section-desc">Nejsme jen další server. Jsme komunita, která žije roleplayem.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">🏙️</div>
+                    <h3>Los Angeles Atmosphere</h3>
+                    <p>Autentické prostředí LA s detaily, které tě vtáhnou do děje. Od Beverly Hills po South Central.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🎭</div>
+                    <h3>High Quality RP</h3>
+                    <p>Přísná pravidla, aktivní staff a hráči, kteří berou roleplay vážně. Žádný random DM.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">💰</div>
+                    <h3>Realistická Ekonomika</h3>
+                    <p>Propracovaný ekonomický systém, legální i ilegální cesty k bohatství a prosperitě.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🚗</div>
+                    <h3>Custom Content</h3>
+                    <p>Unikátní auta, interiéry, joby a systémy vytvořené přímo pro Elite RP.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- A-Team Section -->
+    <section id="a-team" class="section a-team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">ADMINISTRACE</span>
+                <h2 class="section-title">A-Team</h2>
+                <p class="section-desc">Lidé, kteří drží server v chodu a starají se o komunitu.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card owner">
+                    <div class="team-rank">OWNER</div>
+                    <div class="team-avatar">
+                        <div class="avatar-placeholder">W</div>
+                        <div class="avatar-ring"></div>
+                    </div>
+                    <h3 class="team-name">wolfexiiik</h3>
+                    <p class="team-role">Majitel serveru</p>
+                    <div class="team-status online">Online</div>
+                </div>
+                <div class="team-card empty">
+                    <div class="team-rank">CO-OWNER</div>
+                    <div class="team-avatar">
+                        <div class="avatar-placeholder empty">?</div>
+                    </div>
+                    <h3 class="team-name">Nikdo</h3>
+                    <p class="team-role">Pozice volná</p>
+                    <div class="team-status offline">Volné místo</div>
+                </div>
+                <div class="team-card empty">
+                    <div class="team-rank">VEDENÍ</div>
+                    <div class="team-avatar">
+                        <div class="avatar-placeholder empty">?</div>
+                    </div>
+                    <h3 class="team-name">Nikdo</h3>
+                    <p class="team-role">Pozice volná</p>
+                    <div class="team-status offline">Volné místo</div>
+                </div>
+                <div class="team-card empty">
+                    <div class="team-rank">DIRECTOR OF STAFF</div>
+                    <div class="team-avatar">
+                        <div class="avatar-placeholder empty">?</div>
+                    </div>
+                    <h3 class="team-name">Nikdo</h3>
+                    <p class="team-role">Pozice volná</p>
+                    <div class="team-status offline">Volné místo</div>
+                </div>
+                <div class="team-card empty">
+                    <div class="team-rank">HEAD OF STAFF</div>
+                    <div class="team-avatar">
+                        <div class="avatar-placeholder empty">?</div>
+                    </div>
+                    <h3 class="team-name">Nikdo</h3>
+                    <p class="team-role">Pozice volná</p>
+                    <div class="team-status offline">Volné místo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dev-Team Section -->
+    <section id="dev-team" class="section dev-team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">VÝVOJ</span>
+                <h2 class="section-title">Dev-Team</h2>
+                <p class="section-desc">Tvůrci, kteří staví svět Elite RP od základů.</p>
+            </div>
+            <div class="team-grid dev-grid">
+                <div class="team-card developer">
+                    <div class="team-rank">DEVELOPER</div>
+                    <div class="team-avatar">
+                        <div class="avatar-placeholder">W</div>
+                        <div class="avatar-ring"></div>
+                    </div>
+                    <h3 class="team-name">wolfexiiik</h3>
+                    <p class="team-role">Hlavní vývojář</p>
+                    <div class="team-status online">Online</div>
+                </div>
+                <div class="team-card empty">
+                    <div class="team-rank">CAR DEVELOPER</div>
+                    <div class="team-avatar">
+                        <div class="avatar-placeholder empty">?</div>
+                    </div>
+                    <h3 class="team-name">Nikdo</h3>
+                    <p class="team-role">Pozice volná</p>
+                    <div class="team-status offline">Volné místo</div>
+                </div>
+                <div class="team-card developer">
+                    <div class="team-rank">WEB DEVELOPER</div>
+                    <div class="team-avatar">
+                        <div class="avatar-placeholder">W</div>
+                        <div class="avatar-ring"></div>
+                    </div>
+                    <h3 class="team-name">wolfexiiik</h3>
+                    <p class="team-role">Web vývojář</p>
+                    <div class="team-status online">Online</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">VÝHODY</span>
+                <h2 class="section-title">Co nabízíme</h2>
+                <p class="section-desc">Systémy a funkce, které dělají Elite RP výjimečným.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-number">01</div>
+                    <h3>Custom Framework</h3>
+                    <p>Vlastní framework postavený pro maximální výkon a stabilitu.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">02</div>
+                    <h3>Advanced Inventory</h3>
+                    <p>Propracovaný inventář s weight systémem a realistickým chováním.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">03</div>
+                    <h3>Dynamic Jobs</h3>
+                    <p>Desítky legálních i ilegálních povolání s progresí.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">04</div>
+                    <h3>Housing System</h3>
+                    <p>Kupuj, zařizuj a spravuj vlastní nemovitosti po celém LA.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">05</div>
+                    <h3>Gang & Org System</h3>
+                    <p>Vytvářej gangy, organizace a bojuj o území města.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">06</div>
+                    <h3>24/7 Support</h3>
+                    <p>Aktivní staff připravený řešit problémy kdykoliv.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Section -->
+    <section id="join" class="section join">
+        <div class="container">
+            <div class="join-card">
+                <div class="join-content">
+                    <span class="section-tag">PŘIPOJ SE</span>
+                    <h2 class="section-title">Začni svou cestu v Los Angeles</h2>
+                    <p>Stáhni FiveM, přidej se na Discord a připoj se na server. Tvé příběhy teprve začínají.</p>
+                    <div class="join-buttons">
+                        <a href="https://discord.gg/" target="_blank" class="btn btn-primary">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+                            Discord
+                        </a>
+                        <a href="#" class="btn btn-secondary" id="copyIp">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                            Zkopírovat IP
+                        </a>
+                    </div>
+                    <div class="server-ip">
+                        <span>Server IP:</span>
+                        <code id="serverIp">connect elite-rp.cz</code>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <span class="logo-elite">ELITE</span>
+                        <span class="logo-rp">RP</span>
+                    </a>
+                    <p>Prémiový Roleplay server v Los Angeles.<br>© 2024-2026 Elite RP. Všechna práva vyhrazena.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Navigace</h4>
+                        <a href="#home">Domů</a>
+                        <a href="#about">O serveru</a>
+                        <a href="#a-team">A-Team</a>
+                        <a href="#dev-team">Dev-Team</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Komunita</h4>
+                        <a href="#">Discord</a>
+                        <a href="#">Pravidla</a>
+                        <a href="#">TikTok</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Made with ❤️ by <strong>wolfexiiik</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mini Music Player -->
+    <div class="music-player" id="musicPlayer">
+        <div class="player-progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <div class="player-content">
+            <div class="player-info">
+                <div class="track-art">
+                    <div class="art-placeholder">♪</div>
+                </div>
+                <div class="track-details">
+                    <span class="track-title" id="trackTitle">Night Drive</span>
+                    <span class="track-artist" id="trackArtist">Elite RP</span>
+                </div>
+            </div>
+            <div class="player-controls">
+                <button class="control-btn" id="prevBtn" aria-label="Previous">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
+                </button>
+                <button class="control-btn play-btn" id="playBtn" aria-label="Play">
+                    <svg class="play-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                    <svg class="pause-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                </button>
+                <button class="control-btn" id="nextBtn" aria-label="Next">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
+                </button>
+            </div>
+            <div class="player-volume">
+                <button class="control-btn" id="volumeBtn" aria-label="Volume">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/></svg>
+                </button>
+                <input type="range" id="volumeSlider" min="0" max="100" value="70" class="volume-slider">
+            </div>
+        </div>
+        <audio id="audio" preload="metadata">
+            <!-- Přidej vlastní tracky do assets/music/ -->
+            <source src="assets/music/track1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
