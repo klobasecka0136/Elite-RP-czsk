@@ -79,3 +79,103 @@
     });
   });
 })();
+// =================================
+// ELITE RP MUSIC PLAYER
+// =================================
+
+let musicPlayer = null;
+let musicReady = false;
+
+const musicToggle = document.getElementById("music-toggle");
+const volumeSlider = document.getElementById("volume-slider");
+const volumeValue = document.getElementById("volume-value");
+
+// YouTube přehrávač
+window.onYouTubeIframeAPIReady = function () {
+
+    musicPlayer = new YT.Player("music-player", {
+        videoId: "hrVZ4MMT2zs",
+
+        playerVars: {
+            autoplay: 0,
+            controls: 0,
+            rel: 0,
+            playsinline: 1
+        },
+
+        events: {
+            onReady: function () {
+                musicReady = true;
+
+                const volume = Number(volumeSlider.value);
+
+                musicPlayer.setVolume(volume);
+
+                if (volume === 0) {
+                    musicPlayer.mute();
+                }
+            },
+
+            onStateChange: function (event) {
+                if (!musicToggle) return;
+
+                if (event.data === YT.PlayerState.PLAYING) {
+                    musicToggle.textContent = "⏹ Zastavit hudbu";
+                } else {
+                    musicToggle.textContent = "▶ Přehrát hudbu";
+                }
+            }
+        }
+    });
+};
+
+// PŘEHRÁT / ZASTAVIT
+if (musicToggle) {
+
+    musicToggle.addEventListener("click", function () {
+
+        if (!musicReady) return;
+
+        const state = musicPlayer.getPlayerState();
+
+        if (state === YT.PlayerState.PLAYING) {
+
+            musicPlayer.stopVideo();
+
+        } else {
+
+            musicPlayer.seekTo(0, true);
+            musicPlayer.playVideo();
+
+        }
+
+    });
+
+}
+
+// OVLÁDÁNÍ HLASITOSTI
+if (volumeSlider) {
+
+    volumeSlider.addEventListener("input", function () {
+
+        const volume = Number(this.value);
+
+        volumeValue.textContent = volume + " %";
+
+        if (!musicReady) return;
+
+        musicPlayer.setVolume(volume);
+
+        if (volume === 0) {
+
+            musicPlayer.mute();
+
+        } else {
+
+            musicPlayer.unMute();
+
+        }
+
+    });
+
+}
