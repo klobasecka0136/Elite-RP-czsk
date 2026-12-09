@@ -599,91 +599,83 @@ section h2 {
     }
 }
 /* =================================
-   ELITE RP MUSIC PLAYER
+   ELITE RP – MINI MUSIC PLAYER
 ================================= */
 
 .music-player {
     position: fixed;
-    right: 20px;
-    bottom: 20px;
-    left: auto;
-    top: auto;
-
+    right: 15px;
+    bottom: 15px;
     z-index: 99999;
-    width: 300px;
-    padding: 18px;
 
-    border: 1px solid rgba(190, 255, 40, 0.35);
-    border-radius: 15px;
+    width: 220px;
+    padding: 12px;
+
+    border: 1px solid rgba(198, 255, 50, 0.35);
+    border-radius: 12px;
 
     background: rgba(10, 13, 19, 0.96);
     color: white;
 
-    box-shadow: 0 0 25px rgba(190, 255, 40, 0.12);
-
+    box-shadow: 0 0 20px rgba(198, 255, 50, 0.1);
     font-family: inherit;
 }
 
+/* Informace o hudbě */
 .music-info {
     display: flex;
     align-items: center;
-    gap: 12px;
-    margin-bottom: 12px;
+    gap: 10px;
+    margin-bottom: 10px;
 }
 
 .music-info strong {
     display: block;
-    font-size: 13px;
-    letter-spacing: 1px;
+    font-size: 12px;
 }
 
 .music-info small {
     color: #aaa;
-    font-size: 11px;
+    font-size: 10px;
 }
 
 .music-icon {
     color: #c6ff32;
-    font-size: 30px;
+    font-size: 24px;
 }
 
+/* Video úplně schované */
 #music-player {
-    width: 100%;
-    margin-bottom: 10px;
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    pointer-events: none;
 }
 
-#music-player iframe {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    border-radius: 8px;
-}
-
+/* Tlačítko */
 #music-toggle {
     width: 100%;
-    padding: 11px;
+    padding: 9px;
 
     border: none;
-    border-radius: 8px;
+    border-radius: 7px;
 
     background: #c6ff32;
     color: #10130a;
 
+    font-size: 12px;
     font-weight: 800;
     cursor: pointer;
-    transition: 0.2s;
 }
 
-#music-toggle:hover {
-    background: #dcff83;
-    transform: translateY(-2px);
-}
-
+/* Hlasitost */
 .volume-control {
     display: flex;
     align-items: center;
-    gap: 8px;
-    margin-top: 13px;
-    font-size: 12px;
+    gap: 7px;
+    margin-top: 10px;
+    font-size: 11px;
 }
 
 .volume-control input {
@@ -693,16 +685,15 @@ section h2 {
 }
 
 #volume-value {
-    min-width: 35px;
+    min-width: 30px;
     text-align: right;
 }
 
-/* MOBIL */
-
+/* Mobil */
 @media (max-width: 480px) {
     .music-player {
-        width: calc(100% - 40px);
-        right: 20px;
-        bottom: 12px;
+        width: 190px;
+        right: 10px;
+        bottom: 10px;
     }
 }
